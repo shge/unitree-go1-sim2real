@@ -1,0 +1,8 @@
+services:
+  unitree-app:
+    build: .
+    volumes:
+      - ./custom_unitree:/app/custom_unitree
+    working_dir: /app
+    tty: true
+    stdin_open: true
